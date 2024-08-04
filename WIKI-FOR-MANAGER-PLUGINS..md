@@ -1,3 +1,5 @@
+
+
 Пример кода:
 `<perm>`
 `|craftingcontroller.instantbulkcraft| -- <t>give player permissions to instantly bulk craft all items</t>`
@@ -38,3 +40,15 @@ Premium версия будет включать программу, в кото
 
 
 Бесплатная версия бессрочно и практически без ограничений.
+
+
+### Пожертвовать денег: 
+
+[T-BANK](https://www.tinkoff.ru/cf/3uW06qG560q)
+
+[YouMoney](https://yoomoney.ru/to/4100118174208286)
+
+#NOTCOIN -  `UQAdR79u6a38aU_WDDvW_SufrbWa5usYMJmoJ7ZkpZZYwcEx`
+
+TONCOIN - `UQAdR79u6a38aU_WDDvW_SufrbWa5usYMJmoJ7ZkpZZYwcEx`
+
