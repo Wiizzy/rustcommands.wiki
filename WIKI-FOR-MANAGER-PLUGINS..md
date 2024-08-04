@@ -1,6 +1,6 @@
-
-
 Пример кода:
+
+
 `<perm>`
 
 `|craftingcontroller.instantbulkcraft| -- <t>give player permissions to instantly bulk craft all items</t>`
