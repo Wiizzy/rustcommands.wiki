@@ -60,7 +60,7 @@ Premium версия будет включать программу, в кото
 
 [T-BANK](https://www.tinkoff.ru/cf/3uW06qG560q)
 
-[YouMoney](https://yoomoney.ru/to/4100118174208286)
+[YooMoney](https://yoomoney.ru/to/4100118174208286)
 
 #NOTCOIN -  `UQAdR79u6a38aU_WDDvW_SufrbWa5usYMJmoJ7ZkpZZYwcEx`
 
