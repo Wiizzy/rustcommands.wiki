@@ -2,7 +2,9 @@
 
 Пример кода:
 `<perm>`
+
 `|craftingcontroller.instantbulkcraft| -- <t>give player permissions to instantly bulk craft all items</t>`
+
 `</perm>`
 
 `<comm>`
@@ -14,6 +16,14 @@
 
 `<t>shows current craft rate and can set new craft rate with integer.</t>` - текст обязательно должен быть в начале `<t>` , и в конце `</t>`
 
+
+`<perm>` - Начальный тег Permissions
+
+`</perm>` - Конечный тег Permissions
+
+`<comm>` Начальный тег Команд
+
+`</comm>` - Конечный тег Команд
 
 ## _**Название файла должно строго соответствовать.**_
 
