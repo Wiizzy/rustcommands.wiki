@@ -1,19 +1,11 @@
 Пример кода:
 
-
-`<perm>`
-
-`|craftingcontroller.instantbulkcraft| -- <t>give player permissions to instantly bulk craft all items</t>`
-
-`</perm>`
-
-`<comm>`
-
-
-`|craftrate| -- <t>shows current craft rate and can set new craft rate with integer.</t>`
-
-
-`</comm>`
+<perm>
+|craftingcontroller.instantbulkcraft| -- <t>give player permissions to instantly bulk craft all items</t>
+</perm>
+<comm>
+|craftrate| -- <t>shows current craft rate and can set new craft rate with integer.</t>
+</comm>
 
 `|craftingcontroller.instantbulkcraft|` и `|craftrate|` - Права и команды должны быть обернуты  в "|" начале, и в конце "|"
 
